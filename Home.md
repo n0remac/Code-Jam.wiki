@@ -1,1 +1,1 @@
-Welcome to the Code-Jam wiki!
+Welcome to the PreCode-Jam wiki!
